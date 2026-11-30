@@ -22,7 +22,7 @@ import project
 class ProjectTests(unittest.TestCase):
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
-        self.root = Path(self.temporary.name) / "private-work"
+        self.root = Path(self.temporary.name).resolve() / "private-work"
         project.init_project(self.root, "Synthetic design", "A clearly scoped synthetic board", {"board_count": 1}, 2)
         self.addCleanup(self.temporary.cleanup)
 
