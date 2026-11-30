@@ -4,25 +4,25 @@
 
 A portable Codex skill for reference analysis, original character systems, theme lettering, multi-board print layouts, visual review, and complete delivery packages.
 
-[GitHub 仓库](https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill) · [下载安装包](https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill/releases/latest)
+[GitHub 仓库](https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill) · [下载完整安装包](https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill/releases/latest/download/hidrawing-ip-design-skill.zip)
 
 它运行在使用者自己的 Codex 中，不需要 HiDrawing 网站账号或作者的服务器，也不包含作者的账号或 API 密钥。创意分析和工具调度由 Codex 完成；脚本负责可重复的项目记录、矢量字稿、排版、打印导出和打包。
 
-## 能做什么
-
-- 逐张分析参考的视觉语言、版式、模块职责和实际图数，保留用户选定的借鉴范围。
-- 从新主题推导原创角色、母版、动作、表情、服装、场景和应用，保持同套身份。
-- 设计中英文主题字形，生成独立 SVG/PDF 实稿与由真实路径导出的构字网格。
-- 按参考与需求做成套展板；支持不同主题、不同字体和色调，不固定套用某个案例。
-- 核对实际成图数量、衣型、三视、留白、对齐、载体外形、官方标志与实景透视。
-- 交付已选定素材、字形源稿、打印 PDF、同稿 PNG/JPG、分析与实际提示词 DOCX、含校验清单的 ZIP。
-- 保存阶段、版本、哈希、修订原因和图片任务账本，支持中断后续做，避免把已完成图从头重画。
-
-默认在授权范围内自主推进。需要时可要求方向、角色与主视觉、最终打印稿三个确认点。单张测试、仅分析或定点修改不会自动扩大成整套。
-
 ## 安装到 Codex
 
-下载或克隆本仓库后，在仓库目录运行：
+推荐直接把下面这段发给自己的 Codex，让它完成安装和检查：
+
+```text
+请安装这个仓库里的 skills/hidrawing-ip-design 技能，并检查安装是否成功：
+https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill
+```
+
+需要保存文件时，直接[下载完整安装包](https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill/releases/latest/download/hidrawing-ip-design-skill.zip)。只提供这一个安装包，解压后也可以把整个目录交给 Codex 安装。
+
+<details>
+<summary>手动安装、更新与自定义目录（可选）</summary>
+
+下载并解压完整安装包后，在解压出的仓库目录运行 `python install.py`；也可以先克隆仓库：
 
 ```sh
 git clone https://github.com/hidrawing1201-byte/hidrawing-ip-design-skill.git
@@ -39,6 +39,20 @@ python install.py --target /path/to/your/skills
 ```
 
 Codex 支持显式 `$hidrawing-ip-design` 调用，也可按任务自动匹配。若新安装未出现，重启 Codex。目录与调用方式参见 [OpenAI 官方 Skill 文档](https://learn.chatgpt.com/docs/build-skills)。
+
+</details>
+
+## 能做什么
+
+- 逐张分析参考的视觉语言、版式、模块职责和实际图数，保留用户选定的借鉴范围。
+- 从新主题推导原创角色、母版、动作、表情、服装、场景和应用，保持同套身份。
+- 设计中英文主题字形，生成独立 SVG/PDF 实稿与由真实路径导出的构字网格。
+- 按参考与需求做成套展板；支持不同主题、不同字体和色调，不固定套用某个案例。
+- 核对实际成图数量、衣型、三视、留白、对齐、载体外形、官方标志与实景透视。
+- 交付已选定素材、字形源稿、打印 PDF、同稿 PNG/JPG、分析与实际提示词 DOCX、含校验清单的 ZIP。
+- 保存阶段、版本、哈希、修订原因和图片任务账本，支持中断后续做，避免把已完成图从头重画。
+
+默认在授权范围内自主推进。需要时可要求方向、角色与主视觉、最终打印稿三个确认点。单张测试、仅分析或定点修改不会自动扩大成整套。
 
 ## 开始使用
 

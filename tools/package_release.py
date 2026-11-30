@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create deterministic source/skill ZIPs using an explicit public-file allowlist."""
+"""Create one complete installer ZIP using an explicit public-file allowlist."""
 from __future__ import annotations
 import hashlib
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.1.1"
+VERSION = "0.1.2"
 PUBLIC = {"README.md", "LICENSE", "CONTRIBUTING.md", ".gitignore", ".gitattributes", "install.py", "requirements.txt", "requirements-dev.txt", ".github", "skills", "tests", "tools"}
 
 def sha(data: bytes) -> str:
@@ -45,12 +45,10 @@ def package() -> dict:
     output = ROOT/"dist"
     output.mkdir(exist_ok=True)
     all_entries = {"hidrawing-ip-design-skill/"+p.relative_to(ROOT).as_posix(): p.read_bytes() for p in files}
-    skill_root = ROOT/"skills/hidrawing-ip-design"
-    skill_entries = {"hidrawing-ip-design/"+p.relative_to(skill_root).as_posix(): p.read_bytes() for p in files if p.is_relative_to(skill_root)}
     manifests = [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p.read_bytes())} for p in files]
-    result = {"version": VERSION, "artifacts": [
-        write_zip(output/f"hidrawing-ip-design-skill-v{VERSION}.zip", all_entries),
-        write_zip(output/f"hidrawing-ip-design-v{VERSION}.zip", skill_entries)], "source_files": manifests}
+    inventory = {"version": VERSION, "source_files": manifests}
+    all_entries["hidrawing-ip-design-skill/release-manifest.json"] = (json.dumps(inventory, ensure_ascii=False, indent=2)+"\n").encode("utf-8")
+    result = {**inventory, "artifacts": [write_zip(output/"hidrawing-ip-design-skill.zip", all_entries)]}
     (output/"release-manifest.json").write_text(json.dumps(result, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     return result
 
