@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "grid-study",
+  "theme": "Geometric field study",
+  "provenance": "original-paths",
+  "skeleton_description": "Hand-constructed chambers, offset joints and open rectangular counters.",
+  "theme_basis": "A grid and its cells supply the construction principle. This is a small rendering fixture, not a cultural-history or competition design.",
+  "fixture_only": true,
+  "example_license": "CC0-1.0",
+  "proof_page_mm": [
+    210,
+    148
+  ],
+  "runs": [
+    {
+      "id": "zh",
+      "language": "zh",
+      "text": "田",
+      "view_box": [
+        0,
+        0,
+        120,
+        120
+      ],
+      "grid": {
+        "step": 10,
+        "baseline": 115
+      },
+      "glyphs": [
+        {
+          "character": "田",
+          "path": "M5 5H115V115H5Z M20 20V100H100V20Z M51 20H66V100H51Z M20 52H100V67H20Z",
+          "advance": 120,
+          "baseline": 115,
+          "frame": [
+            0,
+            0,
+            120,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "language": "en",
+      "text": "GRID",
+      "view_box": [
+        0,
+        0,
+        240,
+        100
+      ],
+      "grid": {
+        "step": 10,
+        "baseline": 90
+      },
+      "glyphs": [
+        {
+          "character": "G",
+          "path": "M5 10H45V25H20V75H35V58H28V45H50V90H5Z",
+          "advance": 60,
+          "baseline": 90,
+          "frame": [
+            0,
+            0,
+            60,
+            100
+          ]
+        },
+        {
+          "character": "R",
+          "path": "M65 10H105V50H91L110 90H94L80 57V90H65Z M80 25V42H92V25Z",
+          "advance": 60,
+          "baseline": 90,
+          "frame": [
+            60,
+            0,
+            60,
+            100
+          ]
+        },
+        {
+          "character": "I",
+          "path": "M125 10H165V23H153V77H165V90H125V77H137V23H125Z",
+          "advance": 60,
+          "baseline": 90,
+          "frame": [
+            120,
+            0,
+            60,
+            100
+          ]
+        },
+        {
+          "character": "D",
+          "path": "M185 10H210C235 10 235 90 210 90H185Z M200 25V75H208C222 75 222 25 208 25Z",
+          "advance": 60,
+          "baseline": 90,
+          "frame": [
+            180,
+            0,
+            60,
+            100
+          ]
+        }
+      ]
+    }
+  ]
+}

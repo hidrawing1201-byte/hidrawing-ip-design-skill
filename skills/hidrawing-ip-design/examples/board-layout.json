@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "fixture-board",
+  "title": "Local renderer fixture",
+  "page_mm": [
+    297,
+    420
+  ],
+  "fixture_only": true,
+  "example_license": "CC0-1.0",
+  "pages": [
+    {
+      "id": "page-1",
+      "background": "#F2F0E8",
+      "layers": [
+        {
+          "type": "rect",
+          "box": [
+            0,
+            0,
+            297,
+            98
+          ],
+          "fill": "#173C37"
+        },
+        {
+          "type": "title",
+          "geometry": "lettering-geometry.json",
+          "run_id": "zh",
+          "box": [
+            18,
+            15,
+            62,
+            68
+          ],
+          "fill": "#FFF5D5"
+        },
+        {
+          "type": "title",
+          "geometry": "lettering-geometry.json",
+          "run_id": "en",
+          "box": [
+            100,
+            32,
+            170,
+            34
+          ],
+          "fill": "#FFF5D5"
+        },
+        {
+          "type": "logo",
+          "source": "demo-logo.svg",
+          "box": [
+            257,
+            10,
+            24,
+            16
+          ]
+        },
+        {
+          "type": "text",
+          "role": "body",
+          "text": "Self-made rendering fixture. Not a finished user project.",
+          "box": [
+            18,
+            104,
+            261,
+            13
+          ],
+          "font_size_pt": 12,
+          "fill": "#193F3A"
+        },
+        {
+          "type": "section",
+          "box": [
+            18,
+            125,
+            156,
+            177
+          ],
+          "background": "#FFFFFF",
+          "layers": [
+            {
+              "type": "image",
+              "role": "subject",
+              "source": "demo-subject.svg",
+              "box": [
+                9,
+                7,
+                138,
+                142
+              ],
+              "fit": "contain"
+            },
+            {
+              "type": "text",
+              "role": "caption",
+              "text": "A complete subject with no automatic crop.",
+              "box": [
+                9,
+                155,
+                138,
+                13
+              ],
+              "font_size_pt": 10,
+              "fill": "#193F3A"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "box": [
+            186,
+            125,
+            93,
+            177
+          ],
+          "background": "#FFFFFF",
+          "layers": [
+            {
+              "type": "title",
+              "geometry": "lettering-geometry.json",
+              "run_id": "zh",
+              "box": [
+                8,
+                10,
+                77,
+                77
+              ],
+              "fill": "#173C37",
+              "construction_grid": true
+            },
+            {
+              "type": "text",
+              "role": "caption",
+              "text": "The frame, baseline and grid use the actual path coordinate system. Visual reading still needs review.",
+              "box": [
+                8,
+                100,
+                77,
+                60
+              ],
+              "font_size_pt": 11,
+              "fill": "#193F3A"
+            }
+          ]
+        },
+        {
+          "type": "surface",
+          "source": "demo-scene.svg",
+          "artwork": "demo-art.svg",
+          "occlusion_mask": "demo-mask.svg",
+          "corners": [
+            [
+              0.18,
+              0.23
+            ],
+            [
+              0.81,
+              0.18
+            ],
+            [
+              0.77,
+              0.81
+            ],
+            [
+              0.22,
+              0.85
+            ]
+          ],
+          "box": [
+            18,
+            314,
+            261,
+            87
+          ]
+        }
+      ]
+    }
+  ]
+}

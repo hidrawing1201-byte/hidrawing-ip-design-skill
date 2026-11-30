@@ -1,0 +1,4 @@
+interface:
+  display_name: "HiDrawing IP展板设计"
+  short_description: "从参考与需求完成原创IP、成套展板、字形和可打印交付"
+  default_prompt: "使用 $hidrawing-ip-design 根据参考和要求制作原创IP展板并交付素材、字稿和打印文件。"
