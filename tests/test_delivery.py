@@ -108,7 +108,7 @@ class DeliveryTests(unittest.TestCase):
         self.assertEqual(content, compound_signature_fixture())
         self.assertNotIn("FAKE_PROVIDER_API_KEY", observed["env"])
         for key in ["HOME", "USERPROFILE", "XDG_CACHE_HOME", "XDG_CONFIG_HOME", "TMPDIR", "TMP", "TEMP"]:
-            Path(observed["env"][key]).relative_to(self.root)
+                Path(observed["env"][key]).resolve().relative_to(self.root.resolve())
         self.assertEqual(list(self.root.glob(".legacy-doc-*")), [])
 
     def test_legacy_conversion_rejects_renamed_docx_before_publishing_any_output(self):
