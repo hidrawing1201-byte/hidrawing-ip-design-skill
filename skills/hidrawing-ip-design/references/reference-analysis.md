@@ -10,7 +10,7 @@ Use distinct observations for:
 
 - **Style:** medium, geometry, structural/decorative lines, flat fill/gradient locations, material, luminance/saturation relationships, depth, texture, density, cleanliness.
 - **Elements:** identities, architecture/objects, symbols, plants, patterns, mechanisms, and their meanings. Shared style does not authorize copying them.
-- **Layout:** title/subtitle hierarchy, alignment, relative scale and position, image/text relationships, region proportions, reading order, whitespace, icons, decoration roles, and margins.
+- **Layout:** title/subtitle hierarchy, alignment, relative scale and position, actual subject bounds and displayed scale, peer-card and caption relationships, image/text balance, module duties, region proportions, reading order, whitespace, icons, decoration roles, and margins. Distinguish intentional separation from an oversized region with too little content.
 
 A supplied board defaults to a style-and-layout reference unless the user limits the borrowed dimensions or authorizes a new layout. Topic replacement changes content, not that scope. A user-authorized new layout permits reasonable components within that scope without repeated component approvals.
 
@@ -19,6 +19,8 @@ Every visible addition needs a reference position/role or a specific user basis.
 ## Count what is actually visible
 
 Separate independent image units from objects within a composite. For example, one product group photograph can contain several products; those are different counts. Likewise distinguish action poses, visibly different garment constructions, emotions, orthographic views, and palette variants. A pose change does not create a new outfit.
+
+Record repeated presentations separately from independent designs. The same co-brand pattern gallery under two headings is still the same design set; a carrier application or a genuinely distinct supporting graphic serves a different role. Use the pattern-role guidance in [visual-language.md](visual-language.md) when planning these modules.
 
 Distinguish three values: the reference's observed count, the user's requirement/minimum, and the new plan's selected target. Preserve the first as evidence; use explicit user requirements to determine the target. A confirmed plan for twelve images is checked against twelve actual images, even if the initial brief said “at least nine.” If a number is unreadable or partly occluded, retain uncertainty instead of inventing a count or applying a minimum/template.
 
@@ -46,3 +48,5 @@ Perform two internal comparisons before generation:
 2. **Analysis → rewritten prompt:** Are original elements genuinely new? Are selected layout/style dimensions preserved? Does each addition have a basis? Do actual inputs, prompt files, output count, and specifications agree?
 
 Correct discrepancies within the authorized scope. Explain material departures where needed without reopening permissions already given.
+
+For a multi-board set, retain a per-board reference mapping: which observed module duties, image-area hierarchy, and text density the new page preserves or changes. A user-authorized rearrangement may move or consolidate modules; update that mapping to the current layout instead of retaining an obsolete template. Compare the actual final renders with the relevant references during acceptance, not merely the planned image totals.

@@ -17,6 +17,7 @@ Default to autonomous work through internal review and delivery. The user may ch
 
 - Before transferring a reference: read [reference-analysis.md](references/reference-analysis.md). Inspect every actual image/page; distinguish observed facts from target quantities.
 - Before designing identity, hero art, lettering, or applications: read [visual-language.md](references/visual-language.md).
+- When composing or revising boards: use the region-balance, peer-image framing, and pattern-role guidance in [visual-language.md](references/visual-language.md). Correct oversized regions through layout, rather than adding copy to occupy them.
 - When preparing a generation/edit request: use the relevant recipe in [prompt-recipes.md](references/prompt-recipes.md), after filling it from actual evidence.
 - Before calling work final: read [acceptance.md](references/acceptance.md). Inspect the rendered files, not just prompts or script output.
 
@@ -42,6 +43,8 @@ For helper inputs and record semantics, load [project-schema.md](references/proj
 ## Production invariants
 
 User requirements take precedence. By default a supplied board constrains both style and visual layout; a change of topic does not authorize extra slogans, tabs, page numbers, or explanatory copy. Derive new elements from the new topic, keep official logos as supplied originals, and verify actions and garment designs separately.
+
+Evaluate actual visible subjects, distinct module duties, and each rendered board's image–text balance. Image counts, equal container boxes, and zero automated warnings do not establish a visual pass.
 
 Create actual theme-specific main-title geometry and a standalone proof before board placement; outlining an unchanged system font is not original lettering. Honor an explicit ready-made-font choice and label that provenance accurately. Match dynamic perspective to the brief/reference rather than imposing it on static work.
 

@@ -4,7 +4,7 @@
 
 Test at least two source-grounded silhouettes without face, color, labels, or loose explanatory props. Select a form whose defining structure remains visible. Record why important parts exist. “Original” means independently designed for this project, not a claim of worldwide uniqueness.
 
-Freeze the chosen geometry, head/body proportion, face, anatomy, anatomical left/right, fixed details, primary palette relationships, and material. A perspective view and orthographic views serve different purposes. Do not report a target head-to-body ratio or model prompt as a measured output. A new theme needs its own identity decisions; a colorway of the same identity should preserve them.
+Freeze the chosen geometry, head/body proportion, face, anatomy, anatomical left/right, fixed details, primary palette relationships, and the selected rendering treatment. An authorized rendering reinterpretation may change the rendering treatment or materials while preserving the IP's defining face, proportions, anatomy, fixed identifiers, and approved garment structure. Change garment construction only within the requested theme or outfit scope. A perspective view and orthographic views serve different purposes. Do not report a target head-to-body ratio or model prompt as a measured output. A new theme needs its own identity decisions; a colorway of the same identity should preserve them.
 
 Keep the axes separate:
 
@@ -27,11 +27,29 @@ Use large dynamic perspective when the user/reference calls for it: visible weig
 
 Preserve large/medium/small image hierarchy and each board's distinct duties. A main map keeps its complete informational regions; a narrative keeps the complete essential action. A background can be cropped differently from the subject. Match assets to real slots; when full-subject containment leaves a large empty frame, adjust the authorized layout or construct an actual environmental background/foreground composite. Do not solve it with an unrelated texture or a tiny image floating in a dark rectangle.
 
+Diagnose disproportionate whitespace as a region-allocation problem before changing copy. Where the reference or authorized layout does not call for deliberate spaciousness, give short palette labels, captions, or brief notes compact regions. Shrink the module, bring related swatch/name/value/use together, or reassign authorized space to substantive imagery. Adding explanatory paragraphs does not repair an oversized text region. Preserve whitespace that separates groups or protects the reading hierarchy; do not impose a fixed fill percentage.
+
+When the user authorizes merging adjacent regions or changing the main visual's format, revise the layout and the image composition together. A broad horizontal hero needs art composed for its target aspect ratio, with an appropriate subject scale and coherent foreground/background across the width. Rebuild or generate that art when needed and authorized; do not stretch a square source or crop away essential subjects to simulate a panorama. A 3D-style hero remains optional and must retain the chosen IP identity.
+
 If a reference/user requires imagery behind the title, retain theme-related imagery below the lettering's luminance, with clear contrast and quiet glyph surroundings. Do not replace it with an empty header or unsupported noise. Keep text overlays transparent where the art should continue through them; use solid panels only for an actual information-module role.
+
+## Peer images and subject framing
+
+Group images by role before sizing them. Peer cards use consistent visible panel dimensions, aligned edges, caption first baselines, and deliberate row gaps; a main visual and a detail panel may have different sizes. Equal layout boxes alone do not prove alignment when source images contain unequal padding. Place short explanations beside or beneath their own image instead of leaving an oversized, mostly empty text column. Reserve real height for multiline captions so they do not crowd the next row.
+
+For white-background subjects, measure actual content bounds and safe crop limits, then align an appropriate optical axis or subject centre. Character turnarounds and comparable outfit views may use a shared displayed height and foot baseline; a pose or perspective can justify a different optical treatment. Preserve aspect ratios and complete ears, whiskers, cloak edges, hands, feet, tails, and held objects. Equal-width slicing of a source sheet must not cut these structures or include a neighbouring subject. For paired product photos and flat designs, compare the displayed device itself, not the canvas or surrounding scenery; retain real shape and perspective rather than forcing both bounding-box dimensions to match.
+
+When render/line comparisons are requested, pair the same view or composition at comparable scale and alignment. A detail crop needs a clear detail role; it is not a substitute for the complete subject view.
+
+## Co-brand patterns and supporting graphics
+
+Assign distinct duties to co-brand patterns, supporting graphic extensions, and applications. A co-brand pattern carries the combined identity; supporting graphics may abstract source features into clouds, borders, scales, corner ornaments, or other theme-derived components; applications demonstrate use on a carrier. Choose components from the current theme, not a fixed motif list. Reusing approved artwork on products or packaging supports consistency, but displaying the same pattern gallery again does not supply a different module's content or create additional independent designs. When a repeated gallery has no new purpose, consolidate it and use the released area according to the user's layout brief.
 
 ## Theme-specific lettering
 
 Create deliberate glyph construction for main titles, including both Chinese and English when those languages are required. Change theme-related skeleton, stroke joins, weight, proportions, or counters. Plain system type, font outlining alone, stretching, color, shadow, and outline effects do not constitute original glyph design. Main titles on derivative posters/packaging follow the same system; ordinary labels and body text may use readable fonts.
+
+When calligraphic or handwritten lettering is requested, make brush rhythm, pressure changes, taper, joins, and theme-specific gestures visible in the actual glyphs. Describe AI-assisted brush drafts or reconstructed paths accurately; do not present them as a human handwriting original.
 
 An explicit ready-made-font request overrides the original-lettering default. Use the requested available font, respect its license, and label the result as font-derived. If that exact font is unavailable, disclose the missing file/capability; do not silently substitute it or claim original construction.
 
